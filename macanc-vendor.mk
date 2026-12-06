@@ -81,7 +81,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/PanelChaplin/Lut3D_311:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/Lut3D_311 \
     vendor/oneplus/macanc/proprietary/odm/etc/PanelChaplin/Lut3D_312:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/Lut3D_312 \
     vendor/oneplus/macanc/proprietary/odm/etc/PanelChaplin/panelchaplin:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/panelchaplin \
-    vendor/oneplus/macanc/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/oneplus/macanc/proprietary/odm/etc/acdbdata/Audio_Parameter_Version.txt:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Audio_Parameter_Version.txt \
     vendor/oneplus/macanc/proprietary/odm/etc/acdbdata/FTM/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/acdb_cal.acdb \
     vendor/oneplus/macanc/proprietary/odm/etc/acdbdata/MOS/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/MOS/acdb_cal.acdb \
@@ -864,14 +863,18 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json \
     vendor/oneplus/macanc/proprietary/odm/etc/dolby/display/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/display/dolby_vision.cfg \
     vendor/oneplus/macanc/proprietary/odm/etc/dolby/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/dolby_vision.cfg \
+    vendor/oneplus/macanc/proprietary/odm/etc/dolby/dolby_vision_effect.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/dolby_vision_effect.cfg \
+    vendor/oneplus/macanc/proprietary/odm/etc/fusionlight_profile/fusionlight_Main_2_3.json:$(TARGET_COPY_OUT_ODM)/etc/fusionlight_profile/fusionlight_Main_2_3.json \
     vendor/oneplus/macanc/proprietary/odm/etc/horae/horae_target.conf:$(TARGET_COPY_OUT_ODM)/etc/horae/horae_target.conf \
+    vendor/oneplus/macanc/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.audio.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.audio.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_debug_ui.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_debug_ui.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_process.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_process.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_upate.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_upate.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/occe_create.rc:$(TARGET_COPY_OUT_ODM)/etc/init/occe_create.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
-    vendor/oneplus/macanc/proprietary/odm/etc/media_codecs_dolby_vision.xml:$(TARGET_COPY_OUT_ODM)/etc/media_codecs_dolby_vision.xml \
+    vendor/oneplus/macanc/proprietary/odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc \
+    vendor/oneplus/macanc/proprietary/odm/etc/lra_model_0.conf:$(TARGET_COPY_OUT_ODM)/etc/lra_model_0.conf \
     vendor/oneplus/macanc/proprietary/odm/etc/mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/mixer_paths.xml \
     vendor/oneplus/macanc/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/oneplus/macanc/proprietary/odm/etc/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_ODM)/etc/sdm_display_resolution_extn.xml \
@@ -898,9 +901,64 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/sensor/config/oplus_rotation_detect.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/oplus_rotation_detect.json \
     vendor/oneplus/macanc/proprietary/odm/etc/sensor/config/oplus_rotv.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/oplus_rotv.json \
     vendor/oneplus/macanc/proprietary/odm/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/sensor_config.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MOVIE_ANALOG.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MOVIE_ANALOG.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MOVIE_BLUETOOTH.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MOVIE_BLUETOOTH.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MOVIE_DIGITAL.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MOVIE_DIGITAL.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MOVIE_GALILEO.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MOVIE_GALILEO.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MUSIC_ANALOG.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MUSIC_ANALOG.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MUSIC_BLUETOOTH.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MUSIC_BLUETOOTH.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MUSIC_DIGITAL.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MUSIC_DIGITAL.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/HP_MUSIC_GALILEO.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/HP_MUSIC_GALILEO.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE_SPK.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE_SPK.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC_SPK.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC_SPK.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl1.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl10.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl10.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl2.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl3.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl4.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl5.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl5.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl6.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl6.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl7.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl7.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl8.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl8.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl9.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl9.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/WAVE_MMAP.txt \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_0.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F0/wave_he_short_f0_162_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F0/wave_he_short_f0_162_4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/WAVE_MMAP.txt \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_0.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F1/wave_he_short_f0_166_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F1/wave_he_short_f0_166_4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/WAVE_MMAP.txt \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_0.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F2/wave_he_short_f0_170_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F2/wave_he_short_f0_170_4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/WAVE_MMAP.txt \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_0.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F3/wave_he_short_f0_174_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F3/wave_he_short_f0_174_4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/WAVE_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/WAVE_MMAP.txt \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_0.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_0.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_1.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_1.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_2.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_2.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_3.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_3.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F4/wave_he_short_f0_178_4.bin:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F4/wave_he_short_f0_178_4.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/wave_lib/F_MMAP.txt:$(TARGET_COPY_OUT_ODM)/etc/wave_lib/F_MMAP.txt \
     vendor/oneplus/macanc/proprietary/odm/etc/wifi/wcn7750/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.elf \
     vendor/oneplus/macanc/proprietary/odm/etc/wifi/wcn7750/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/regdb.bin \
+    vendor/oneplus/macanc/proprietary/odm/firmware/aw8697_haptic_170.bin:$(TARGET_COPY_OUT_ODM)/firmware/aw8697_haptic_170.bin \
+    vendor/oneplus/macanc/proprietary/odm/firmware/aw8697_haptic_170_soft.bin:$(TARGET_COPY_OUT_ODM)/firmware/aw8697_haptic_170_soft.bin \
     vendor/oneplus/macanc/proprietary/odm/firmware/fastchg/24855/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/24855/charging_hyper_mode_config.txt \
     vendor/oneplus/macanc/proprietary/odm/firmware/fastchg/batt_dchg_ctrl_config_table.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/batt_dchg_ctrl_config_table.txt \
     vendor/oneplus/macanc/proprietary/odm/firmware/fastchg/batt_eis_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/batt_eis_config.txt \
@@ -928,6 +986,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b07 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b08 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.mdt \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b00:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b00 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b01:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b01 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b02:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b02 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b03:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b03 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b04:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b04 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b05:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b05 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b06:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b06 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b07 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b08 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.mdt \
     vendor/oneplus/macanc/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/oneplus/macanc/proprietary/odm/firmware/tp/macan/GloveDetect.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/GloveDetect.tflite \
     vendor/oneplus/macanc/proprietary/odm/firmware/tp/macan/libIfp.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/libIfp.so \
@@ -945,6 +1013,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/firmware/tp/macan/vnd_touch_project_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/vnd_touch_project_config.xml \
     vendor/oneplus/macanc/proprietary/odm/firmware/tp/macan/vnd_touch_scene_config_main.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/vnd_touch_scene_config_main.xml \
     vendor/oneplus/macanc/proprietary/odm/firmware/tp/macan/vnd_tp_fw_main.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/macan/vnd_tp_fw_main.bin \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b00:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b00 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b01:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b01 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b02:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b02 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b03:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b03 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b04:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b04 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b05:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b05 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b06:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b06 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b07:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b07 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.b08:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b08 \
+    vendor/oneplus/macanc/proprietary/odm/firmware/uff_face.mdt:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.mdt \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_gx.b00:$(TARGET_COPY_OUT_ODM)/firmware/uff_gx.b00 \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_gx.b01:$(TARGET_COPY_OUT_ODM)/firmware/uff_gx.b01 \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_gx.b02:$(TARGET_COPY_OUT_ODM)/firmware/uff_gx.b02 \
@@ -1069,6 +1147,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/oneplus/macanc/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
     vendor/oneplus/macanc/proprietary/vendor/etc/ltm_config_AA607_P_7_A0020_dsc_cmd_mode_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ltm_config_AA607_P_7_A0020_dsc_cmd_mode_panel.xml \
+    vendor/oneplus/macanc/proprietary/vendor/etc/media_codecs_dolby_vision.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_vision.xml \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b01 \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b02 \
@@ -1118,8 +1197,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP_1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mbn \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP_1.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mdt \
     vendor/oneplus/macanc/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
-    vendor/oneplus/macanc/proprietary/vendor/firmware/aw8697_haptic_170.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic_170.bin \
-    vendor/oneplus/macanc/proprietary/vendor/firmware/aw8697_haptic_170_soft.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic_170_soft.bin \
     vendor/oneplus/macanc/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
     vendor/oneplus/macanc/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
     vendor/oneplus/macanc/proprietary/vendor/firmware/evass.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b02 \
@@ -1516,6 +1593,7 @@ PRODUCT_PACKAGES += \
     libsfeShiftExtrapolation \
     libsgutils2 \
     libsiminputgenutil \
+    libsivibrator \
     libspectre \
     libswregistrationalgo \
     libtfestriping \
@@ -1553,6 +1631,9 @@ PRODUCT_PACKAGES += \
     libvpp_svc_skel \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
+    vendor.qti.hardware.soter-V1-ndk \
+    libdolbyeffect_4.1 \
+    liboplusdolbyeffect_4.1 \
     libQnnHtpV81Skel.signed.aiframe \
     libwechatsrubwc_skel \
     libQnnHtpV81Skel.unsigned.aiframe \
@@ -1646,6 +1727,7 @@ PRODUCT_PACKAGES += \
     libVideoAIProc \
     libVideoMLFT \
     libWaterMark \
+    lib_cryptoeng_api \
     lib_geofencing \
     lib_rectify \
     libaecCustom \
@@ -1719,6 +1801,7 @@ PRODUCT_PACKAGES += \
     libocce3a \
     libocompression \
     libomp \
+    liboplus_audiox \
     libopluscameraframeboost \
     liboplusdfx \
     libopluspdparam \
@@ -1728,6 +1811,7 @@ PRODUCT_PACKAGES += \
     libosie_process \
     liboutils \
     libpngwrapper \
+    libqsee_keybox_ca \
     libqsh.utils \
     libremosaic_wrapper \
     libremosaiclib \
@@ -1736,6 +1820,7 @@ PRODUCT_PACKAGES += \
     libsharebuffer \
     libsharebuffer_impl \
     libssd_det \
+    libstfaceunlockocl_uff \
     libtensorflowlite_oplus \
     libtfa98xx \
     libtrace \
@@ -1745,8 +1830,14 @@ PRODUCT_PACKAGES += \
     libwrapper_te \
     libyuvwrapper \
     libzlib \
+    libOplusSpatializerAidl \
+    vendor.dolby.dvs-V1-ndk \
     vendor.oplus.hardware.camera.aon-service-impl \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
+    vendor.oplus.hardware.cryptoeng-V1-ndk \
+    vendor.oplus.hardware.cryptoeng@1.0 \
+    vendor.oplus.hardware.fido.fido2ca-V1-ndk \
+    vendor.oplus.hardware.fido.fidoca-V1-ndk \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     odm_lib_rfsa_adsp_libCalculator_skel_so \
     odm_lib_rfsa_adsp_libQnnHtpV81_so \
@@ -1764,10 +1855,19 @@ PRODUCT_PACKAGES += \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
+    dvs-aidl-service.xml \
     manifest_oplus_camera_rfi.xml \
     manifest_oplus_cammidasservice_aidl.xml \
+    manifest_oplus_cryptoeng.xml \
     manifest_oplus_sendextcamcmd.xml \
     vendor.oplus.camera.aon-impl.xml \
     vendor.qti.camera.provider-service_64 \
+    dvs-aidl-service \
     vendor.oplus.hardware.cammidasservice-V1-service \
+    vendor.oplus.hardware.cryptoeng@1.0-service \
     occe_create
+
+PRODUCT_COPY_FILES += \
+    vendor/oneplus/macanc/proprietary/odm/etc/temperature_profile/sys_thermal_control_config.xml:$(TARGET_COPY_OUT_ODM)/etc/temperature_profile/sys_thermal_control_config.xml \
+    vendor/oneplus/macanc/proprietary/vendor/etc/charger_cool_down.conf:$(TARGET_COPY_OUT_VENDOR)/etc/charger_cool_down.conf \
+    vendor/oneplus/macanc/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf

@@ -12,6 +12,7 @@ $(call add-radio-file-sha1-checked,radio/aop_config.img,601915fa9888bb0d7307cd64
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,ff4435d559dfb650390b7e323d712af29c7d4dd8)
 $(call add-radio-file-sha1-checked,radio/cpucp.img,7e9bba53923e8635a116aa1263585a6ef7b982ab)
 $(call add-radio-file-sha1-checked,radio/cpucp_dtb.img,cbc810624bcb8200b551f106b5f6e0eb11ef1420)
+$(call add-radio-file-sha1-checked,radio/dcp.img,6fc9b4b887fc4418755411662afb3662f44d3cfe)
 $(call add-radio-file-sha1-checked,radio/devcfg.img,8e05b1e37a751f79814e1a93b88f5d46c2b624fb)
 $(call add-radio-file-sha1-checked,radio/dsp.img,c87bc39f0af50000d17beae2b10f2b62d50b2b88)
 $(call add-radio-file-sha1-checked,radio/engineering_cdt.img,4a08722de4715529a67717bd2d1d0fe702b475f5)
